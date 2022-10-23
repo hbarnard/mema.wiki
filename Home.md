@@ -1,4 +1,5 @@
-Welcome to the mema wiki!
+<i>Welcome to the mema3 wiki!</i>
+
 <h2>Build Your Own Mema3</h2>
 
 This probably won't completely 'work', but I'll keep it updated. It will need an Ubuntu system with camera, microphone and speakers. Probably a USB webcam + microphone will work for some of it.

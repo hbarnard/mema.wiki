@@ -6,16 +6,18 @@ This probably won't completely 'work', but I'll keep it updated. It will need an
 First `git clone https://github.com/hbarnard/mema.git`
 
 Next Docker Installs for Rhasspy, Mimic3 and Node-Red.
-Rhasspy
+
+<h3>Rhasspy</h3>
 
 `docker run -d -p 12101:12101       --name rhasspy       --restart unless-stopped       -v "$HOME/.config/rhasspy/profiles:/profiles"       -v "/etc/localtime:/etc/localtime:ro"       --device /dev/snd:/dev/snd       rhasspy/rhasspy       --user-profiles /profiles       --profile en`
-`Mimic3`
+
+<h3>Mimic3</h3>
 
 This is the 'better' text to speech rather than, for example, espeak. It must be configured in Rhasspy as MaryTTS, a cheat, external http.
 
 `sudo docker run  --privileged      -it  --restart unless-stopped      -p 59125:59125        -v "${HOME}/.local/share/mycroft/mimic3:/home/mimic3/.local/share/mycroft/mimic3"        'mycroftai/mimic3'`
 
-Node-Red
+<h3>Node-Red</h3>
 
 Docker install is broken on Raspberry Pi but should be OK elsewhere:
 

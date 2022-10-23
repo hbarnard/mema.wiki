@@ -15,4 +15,3 @@ This is in `etc/mema.ini` in the `mema` project folder
 System logging probably needs to be turned off on Raspberry Pi installs, otherwise /var/log/ will just fill up: `systemctl disable rsyslog`
 
 
-

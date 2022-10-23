@@ -22,7 +22,8 @@ This is the 'better' text to speech rather than, for example, espeak. It must be
 Docker install is broken on Raspberry Pi but should be OK elsewhere:
 
 `docker run -it -p 1880:1880 -v node_red_data:/data --name mema_nodered nodered/node-red`
-`Python3 and Libraries`
+`
+<h3>Python3 and Libraries</h3>
 
 I'll put these into a requirements file at some stage, but they haven't stabilised yet.
 

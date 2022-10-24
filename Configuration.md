@@ -11,7 +11,7 @@ Rhasspy configuration folder needs to go into the user's `.configuration` folder
 
 This is in `etc/mema.ini` in the `mema` project folder. Also, unless you want to test (the normal state of things currently)<br/>
 `sudo mv intent_server.service /etc/systemd/system`<br/>
-`sudo systemctl enable intent_server.service` followed by reboot.
+`sudo systemctl enable intent_server.service`<br/>followed by service start or reboot.
 
 <h3>System Logging</h3>
 System logging probably needs to be turned off on Raspberry Pi installs, otherwise <pre>/var/log/</pre> will just fill up:

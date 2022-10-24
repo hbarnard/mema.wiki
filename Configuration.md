@@ -15,9 +15,7 @@ This is in `etc/mema.ini` in the `mema` project folder. Also, unless you want to
 
 <h3>System Logging</h3>
 System logging probably needs to be turned off on Raspberry Pi installs, otherwise ` /var/log/ ` will just fill up 
- `systemctl disable rsyslog`
-
-Of course, keep them running, if you need to look at installation/running problems
+ `systemctl disable rsyslog` Of course, keep them running, if you need to look at installation/running problems
 
 
 

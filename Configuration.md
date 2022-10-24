@@ -14,8 +14,8 @@ This is in `etc/mema.ini` in the `mema` project folder. Also, unless you want to
 `sudo systemctl enable intent_server.service`<br/>followed by service start or reboot.
 
 <h3>System Logging</h3>
-System logging probably needs to be turned off on Raspberry Pi installs, otherwise `/var/log/` will just fill up 
-`systemctl disable rsyslog`
+System logging probably needs to be turned off on Raspberry Pi installs, otherwise ` /var/log/ ` will just fill up 
+ `systemctl disable rsyslog`
 
 Of course, keep them running, if you need to look at installation/running problems
 

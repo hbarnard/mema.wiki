@@ -1,4 +1,4 @@
-HTTP Endpoints
+<h3>HTTP Endpoints</h3>
 
 Since Mema is not monolithic, there are HTTP end points for (nearly) every component:
 
@@ -10,3 +10,7 @@ Since Mema is not monolithic, there are HTTP end points for (nearly) every compo
 <tr><td>Python Intent</td><td>http://localhost:8000</td></tr>
 
 </table>
+
+<h3>Using the Endpoints</h3>
+
+The Rhasspy core will give a configuration page. Mimic3 page can be used to test whether the Text to Speech (TTS) is working

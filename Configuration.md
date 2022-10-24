@@ -9,7 +9,7 @@ Rhasspy configuration folder needs to go into the user's `.configuration` folder
 
 <h3>Python Intent Server</h3>
 
-This is in `etc/mema.ini` in the `mema` project folder. Also, unless you want to test (the normal state of things currently)
+This is in `etc/mema.ini` in the `mema` project folder. Also, unless you want to test (the normal state of things currently)<br/>
 `sudo mv intent_server.service /etc/systemd/system`<br/>
 `sudo systemctl enable intent_server.service` followed by reboot.
 

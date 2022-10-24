@@ -4,9 +4,9 @@ Since Mema is not monolithic, there are HTTP end points for (nearly) every compo
 
 <table>
 <th><td>Name</td><td>Endpoint</td></th>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>Rhasspy Core</td><td>http://localhost:12101</td></tr>
+<tr><td>Mimic3</td><td>http://localhost:59125</td></tr>
+<tr><td>Node Red</td><td>http://localhost:1880</td></tr>
+<tr><td>Python Intent</td><td>http://localhost:8000</td></tr>
 
 </table>

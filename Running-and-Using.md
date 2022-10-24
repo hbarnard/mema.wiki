@@ -14,3 +14,6 @@ Since Mema is not monolithic, there are HTTP end points for (nearly) every compo
 <h3>Using the Endpoints</h3>
 
 The Rhasspy core will give a configuration page, this includes adding voice commands which will then need to be reflected in Python Intent Server. Mimic3 page can be used to test whether the Text to Speech (TTS) is working. Node Red can be used to add change the reactions of Rhasspy, use with some caution, because changing the main flow will stop everything working.
+
+Docker is used to launch the first three, but there is a `systemd` service that can be installed to run the intent server intent_server.service to be installed and enabled. During testing, it's just run locally as `uvicorn --host 0.0.0.0  intent_server:app --reload` from the project directory
+

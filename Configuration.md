@@ -11,7 +11,11 @@ Rhasspy configuration folder needs to go into the user's `.configuration` folder
 
 This is in `etc/mema.ini` in the `mema` project folder
 
-<h3></h3>
-System logging probably needs to be turned off on Raspberry Pi installs, otherwise `/var/log/` will just fill up:
-`systemctl disable rsyslog`
+<h3>System Logging</h3>
+System logging probably needs to be turned off on Raspberry Pi installs, otherwise <pre>/var/log/</pre> will just fill up:
+<pre>systemctl disable rsyslog</pre>
+
+Of course, keep them running, if you need to look at installation/running problems
+
+
 

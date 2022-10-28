@@ -3,7 +3,7 @@
 
 Rhasspy configuration folder needs to go into the user's `.configuration` folder as the en configuration. This copy/paste may not completely work, need to try it.
 
-The web configurator is at http://localhost:12101. This may be http://<lan-address>:12101 of course, since most of the technical work is better done via ssh and sshfs. Nearly all the configuration choices are default except for the Mimic3 masquerading as MaryTSS, by using the same port. 
+The web configurator is at http://localhost:12101. This may be http://<i>lan-address</i>:12101 of course, since most of the technical work is better done via ssh and sshfs. Nearly all the configuration choices are default except for the Mimic3 masquerading as MaryTSS, by using the same port. 
 
 Mimic3 will be integrated into Rhasspy <i>soon</i>. This is useful because it will mean that many of the parameters (choice of voice, speech XML etc.) will probably be easier to use.
 

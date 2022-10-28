@@ -17,3 +17,9 @@ The Rhasspy core will give a configuration page, this includes adding voice comm
 
 Docker is used to launch the first three, but there is a `systemd` service that can be installed to run the intent server intent_server.service to be installed and enabled. During testing, it's just run locally as `uvicorn --host 0.0.0.0  intent_server:app --reload` from the project directory, this means that logging appears on the terminal.
 
+<h3>Current Set of Commands</h3>
+
+Voice commands are configured at the Rhasspy end point. However the database etc. has to do <i>something</i> with them, mainly this logic is in `intent_server.py` which I am now gradually tidying up.
+
+
+

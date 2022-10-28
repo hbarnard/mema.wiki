@@ -19,7 +19,7 @@ The configuration is `<project_folder>/etc/mema.ini`. Also, unless you want to t
 `sudo systemctl enable intent_server.service`<br/>followed by service start or reboot. However, for work and development, better to run it locally: <br/> `uvicorn --host 0.0.0.0  intent_server:app --reload`
 
 <h3>System Logging</h3>
-System logging probably needs to be turned off on Raspberry Pi installs, otherwise `/var/log/` will just fill up `systemctl disable rsyslog` Of course, keep them running, if you need to look at installation/running problems
+System logging probably needs to be turned off on Raspberry Pi installs, otherwise <code>/var/log/</code> will just fill up `systemctl disable rsyslog` Of course, keep them running, if you need to look at installation/running problems
 
 
 

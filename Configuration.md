@@ -16,7 +16,7 @@ Mimic3 will be integrated into Rhasspy <i>soon</i>. This is useful because it wi
 
 The configuration is `<project_folder>/etc/mema.ini`. Also, unless you want to test (the normal state of things currently)<br/>
 `sudo mv intent_server.service /etc/systemd/system`<br/>
-`sudo systemctl enable intent_server.service`<br/>followed by service start or reboot. However, for work and development, better to run it locally: `uvicorn --host 0.0.0.0  intent_server:app --reload`
+`sudo systemctl enable intent_server.service`<br/>followed by service start or reboot. However, for work and development, better to run it locally: <br/> `uvicorn --host 0.0.0.0  intent_server:app --reload`
 
 <h3>System Logging</h3>
 System logging probably needs to be turned off on Raspberry Pi installs, otherwise `/var/log/` will just fill up `systemctl disable rsyslog` Of course, keep them running, if you need to look at installation/running problems

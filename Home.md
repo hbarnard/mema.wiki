@@ -26,7 +26,7 @@ Docker install is broken on Raspberry Pi but should be OK elsewhere:
 `
 <h3>Python3 and Libraries</h3>
 
-I'll put these into a requirements file at some stage, but they haven't stabilised yet.
+I'll put these into a requirements file at some stage, but they haven't stabilised yet. Please use the classic method of letting Python complain about things that are missing. Some may also be surplus to requirements now, but there are no big libraries currently. `ntlk` may get used soon though.
 
 `import sys`<br/>
 `import subprocess`<br/>

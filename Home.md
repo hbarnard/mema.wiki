@@ -28,22 +28,22 @@ Docker install is broken on Raspberry Pi but should be OK elsewhere:
 
 I'll put these into a requirements file at some stage, but they haven't stabilised yet.
 
-`import sys`
-`import subprocess`
-`import requests`
-`import sqlite3`
-`from pathlib import Path`
-`from time import sleep`
-`import board`
-`import datetime`
-`#import threading`
-`import replicate`
-`from picamera import PiCamera`
-`# FastApi`
-`from fastapi import FastAPI, Request`
-`from fastapi import UploadFile, File, Form`
-`from fastapi import APIRouter, Query, HTTPException`
-`from fastapi.templating import Jinja2Templates`
-`from fastapi.responses import HTMLResponse`
-`from fastapi.staticfiles import StaticFiles`
-`from fastapi.middleware.cors import CORSMiddleware`
+`import sys`<br/>
+`import subprocess`<br/>
+`import requests`<br/>
+`import sqlite3`<br/>
+`from pathlib import Path`<br/>
+`from time import sleep`<br/>
+`import board`<br/>
+`import datetime`<br/>
+`#import threading`<br/>
+`import replicate`<br/>
+`from picamera import PiCamera`<br/>
+`# FastApi`<br/>
+`from fastapi import FastAPI, Request`<br/>
+`from fastapi import UploadFile, File, Form`<br/>
+`from fastapi import APIRouter, Query, HTTPException`<br/>
+`from fastapi.templating import Jinja2Templates`<br/>
+`from fastapi.responses import HTMLResponse`<br/>
+`from fastapi.staticfiles import StaticFiles`<br/>
+`from fastapi.middleware.cors import CORSMiddleware`<br/>

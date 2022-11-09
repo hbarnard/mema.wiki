@@ -18,7 +18,7 @@ This is the 'better' text to speech rather than, for example, espeak. It must be
 
 `sudo docker run  --privileged      -it  --restart unless-stopped      -p 59125:59125        -v "${HOME}/.local/share/mycroft/mimic3:/home/mimic3/.local/share/mycroft/mimic3"        'mycroftai/mimic3'`
 
-This seems to work on the Pi4 but have problems with the Rhasspy interface on the Laptop. Therefore I've kept espeak for the moment, more robotic but lots of languages and very stable.
+This seems to work on the Pi4 but <i>have problems with the Rhasspy interface on the Laptop</i>. Therefore I've kept espeak on the Laptop for the moment, more robotic but lots of languages and very stable.
 
 <h3>Node-Red</h3>
 

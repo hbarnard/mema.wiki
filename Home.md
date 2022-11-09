@@ -25,6 +25,8 @@ This seems to work on the Pi4 but <i>have problems with the Rhasspy interface on
 Docker install is broken on Raspberry Pi but should be OK elsewhere:
 
 `docker run -it -p 1880:1880 -v node_red_data:/data --name mema_nodered nodered/node-red`
+
+I'm currently running it outside docker as a normal process on the Laptop, gives more access to debugging.
 `
 <h3>Python3 and Libraries</h3>
 

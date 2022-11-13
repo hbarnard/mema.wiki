@@ -1,4 +1,4 @@
-As Mema is based on Rhasspy which is a smart speaker and home automation platform, it is open to (feasible) new activities. This is analogous to adding a new skill to a home automation server or smart speaker. Normally some Python3 will be required for this.
+As Mema is based on Rhasspy which is a smart speaker and home automation platform, it is open to new activities. This is analogous to adding a new skill to a home automation server or smart speaker. Normally some Python3 will be required for this.
 
 The steps are:
 

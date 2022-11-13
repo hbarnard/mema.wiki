@@ -1,0 +1,24 @@
+As Mema is based on Rhasspy which is a smart speaker and home automation platform, it is open to (feasible) new activities. This is analogous to adding a new skill to a home automation server or smart speaker. Normally some Python3 will be required for this.
+
+The steps are:
+
+1. Define the voice commands that start the skill.
+2. Put these into `sentences.ini` via `http://<ip_address>:12101/` see left hand menu
+3. Add the new intent keyword into the dispatch table in `intent_server.py`
+`   # intents are the options see: https://stackoverflow.com/questions/17881409/whats-an-alternative-to-if-elif-statements-in-python`
+    `{`
+
+        `'TakePhoto'  : run_photo_command,`
+        `'TellStory'  : print("tell story found"),   `
+        `'Associate'  : print("associate photo and story found"),`
+        `'RecordStory': run_record_command,`
+        `'RecordVideo': run_video_command,`
+        `'KillVideo'  : run_kill_video_command,  `
+        `'LabelVideo' : run_label_video_command,       `
+        `'SlicePie'   : run_pie,`
+        `'DuckDuck'   : run_search_command  `
+        `'<new_intent>'  : <run_new_command>intent_server.py`
+
+4. Make a function in the intent server for the new command.
+5. If necessary write a script that is called by the function `record_story.py` is an example
+

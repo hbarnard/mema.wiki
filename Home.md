@@ -28,6 +28,12 @@ Docker install is broken on Raspberry Pi but should be OK elsewhere:
 
 I'm currently running it outside docker as a normal process on the Laptop, gives more access to debugging.
 `
+<h3>Mosquitto</h3>
+
+Started to use an external instance of this, rather than the one in Rhasspy. Gives more flexbility and also offloads some tasks from the centre. Also can examine and tune messages. Bit more complexity though.
+
+
+
 <h3>Python3 and Libraries</h3>
 
 I'll put these into a requirements file at some stage, but they haven't stabilised yet. Please use the classic method of letting Python complain about things that are missing. Some may also be surplus to requirements now, but there are no big libraries currently. `ntlk` may get used soon though.

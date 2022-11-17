@@ -20,5 +20,9 @@ The steps are:
         `'<new_intent>'  : <run_new_command>intent_server.py`
 
 4. Make a function in the intent server for the new command.
-5. If necessary write a script that is called by the function `record_story.py` is an example
+5. If necessary write a script that is called by the function `take_picture.py` is an example, take a look
+6. Normally the scripts return <something>|media_path which is then used for the sqllite3 database
+7. Add any necessary entries in etc/mema.ini to be used by the script
+8. Test the script by itself on the command line before integration
+
 

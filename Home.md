@@ -16,7 +16,7 @@ Next Docker Installs for Rhasspy, Mimic3 and Node-Red.
 
 This is the 'better' text to speech rather than, for example, espeak. It must be configured in Rhasspy as MaryTTS, a cheat, external http.
 
-`sudo docker run  --privileged      -it  --restart unless-stopped      -p 59125:59125        -v "${HOME}/.local/share/mycroft/mimic3:/home/mimic3/.local/share/mycroft/mimic3"        'mycroftai/mimic3'`
+`sudo docker run  --privileged      -d  --restart unless-stopped      -p 59125:59125        -v "${HOME}/.local/share/mycroft/mimic3:/home/mimic3/.local/share/mycroft/mimic3"        'mycroftai/mimic3'`
 
 This seems to work on the Pi4 but <i>have problems with the Rhasspy interface on the Laptop</i>. Therefore I've kept espeak on the Laptop for the moment, more robotic but lots of languages and very stable.
 
@@ -24,9 +24,9 @@ This seems to work on the Pi4 but <i>have problems with the Rhasspy interface on
 
 Docker install is broken on Raspberry Pi but should be OK elsewhere:
 
-`docker run -it -p 1880:1880 -v node_red_data:/data --name mema_nodered nodered/node-red`
+`docker run -d -p 1880:1880 -v node_red_data:/data   --restart unless-stopped  --name mema_nodered nodered/node-red`
 
-I'm currently running it outside docker as a normal process on the Laptop, gives more access to debugging.
+I'm currently running it outside docker as a normal process on the Laptop, gives more access to debugging. You only want -it if debugging otherwise -d.
 `
 <h3>Mosquitto</h3>
 

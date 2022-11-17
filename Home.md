@@ -26,7 +26,9 @@ Docker install is broken on Raspberry Pi but should be OK elsewhere:
 
 `docker run -d -p 1880:1880 -v node_red_data:/data   --restart unless-stopped  --name mema_nodered nodered/node-red`
 
-I'm currently running it outside docker as a normal process on the Laptop, gives more access to debugging. You only want -it if debugging otherwise -d.
+I'm currently running it outside docker as a normal process on the Laptop, gives more access to debugging. 
+
+Docker note: **You only want -it if debugging otherwise -d.**
 `
 <h3>Mosquitto</h3>
 

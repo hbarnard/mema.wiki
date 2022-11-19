@@ -18,7 +18,7 @@ This is the 'better' text to speech rather than, for example, espeak. It must be
 
 `sudo docker run  --privileged      -d  --restart unless-stopped      -p 59125:59125        -v "${HOME}/.local/share/mycroft/mimic3:/home/mimic3/.local/share/mycroft/mimic3"        'mycroftai/mimic3'`
 
-Now works on the laptop, speech api is at http://<webaddress>:59125/process some confusion in the documentation about this.
+Now works on the laptop, speech api is at `http://<webaddress>:59125/process` some confusion in the documentation about this.
 
 
 <h3>Node-Red</h3>

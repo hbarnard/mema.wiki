@@ -25,7 +25,8 @@ Voice commands are configured at the Rhasspy end point. However the database etc
 
 Needs `gunicorn` to run and also create `/usr/share/pyshared/mema` manually at the moment.
 
-This is in the project file in <pre>mema/etc/systemd</pre> directory:
+This is in the project file in `mema/etc/systemd` directory:
+
 <pre>
 cd etc/systemd
 sudo cp intent_server.service /etc/systemd/system

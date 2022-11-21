@@ -22,13 +22,13 @@ Docker is used to launch the first three, but there is a `systemd` service that 
 Voice commands are configured at the Rhasspy end point. However the database etc. has to do <i>something</i> with them, mainly this logic is in `intent_server.py` which I am now gradually tidying up.
 
 <h3>Intent Server Systemd Service</h3>
-This is in the project file in mema/etc/systemd:
+This is in the project file in `mema/etc/systemd` directory:
 <pre>
-`cd etc/systemd`
-`sudo cp intent_server.service /etc/systemd/system`
-`sudo systemctl enable intent_server.service`
-`sudo systemctl daemon-reload`
-`sudo systemctl start intent_server`
+cd etc/systemd
+sudo cp intent_server.service /etc/systemd/system
+sudo systemctl enable intent_server.service
+sudo systemctl daemon-reload
+sudo systemctl start intent_server
 </pre>
 This is preliminary and may need a bit of debugging.
 

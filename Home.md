@@ -6,7 +6,7 @@ This probably won't completely 'work', but I'll keep it updated. It will need an
 
 First `git clone https://github.com/hbarnard/mema.git`
 
-Next Docker Installs for Rhasspy, Mimic3 and Node-Red.
+Next Docker Installs for Rhasspy, Mimic3 and Node-Red. We are using the host network rather than container network. This means that all the component connections can be configured as `localhost` and, in principle, everything except external AI will work without any network present. Also, the names are now `mema_<something>` for` docker ps -a` convenience etc. etc.
 
 <h3>Rhasspy</h3>
 
@@ -27,9 +27,9 @@ Docker install is broken on Raspberry Pi but should be OK elsewhere:
 
 `docker run -d --network host -v node_red_data:/data   --restart unless-stopped  --name mema_nodered nodered/node-red`
 
-I'm currently running it outside docker as a normal process on the Laptop, gives more access to debugging. 
 
-Docker note: **You only want -it if debugging otherwise -d.**
+
+General Docker note: **You only want -it if debugging otherwise -d.**
 `
 <h3>Mosquitto</h3>
 

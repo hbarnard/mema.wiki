@@ -10,13 +10,13 @@ Next Docker Installs for Rhasspy, Mimic3 and Node-Red.
 
 <h3>Rhasspy</h3>
 
-`docker run -d -p 12101:12101       --name rhasspy       --restart unless-stopped       -v "$HOME/.config/rhasspy/profiles:/profiles"       -v "/etc/localtime:/etc/localtime:ro"       --device /dev/snd:/dev/snd       rhasspy/rhasspy       --user-profiles /profiles       --profile en`
+`docker run -d --network host       --name mema_rhasspy       --restart unless-stopped       -v "$HOME/.config/rhasspy/profiles:/profiles"       -v "/etc/localtime:/etc/localtime:ro"       --device /dev/snd:/dev/snd       rhasspy/rhasspy       --user-profiles /profiles       --profile en`
 
 <h3>Mimic3</h3>
 
 This is the 'better' text to speech rather than, for example, espeak. It must be configured in Rhasspy as MaryTTS, a cheat, external http.
 
-`sudo docker run  --privileged      -d  --restart unless-stopped      -p 59125:59125        -v "${HOME}/.local/share/mycroft/mimic3:/home/mimic3/.local/share/mycroft/mimic3"        'mycroftai/mimic3'`
+`sudo docker run --network host      -d  --restart unless-stopped      --network host --name mema_mimic3       -v "${HOME}/.local/share/mycroft/mimic3:/home/mimic3/.local/share/mycroft/mimic3"        'mycroftai/mimic3'`
 
 Now works on the laptop, speech api is at `http://<webaddress>:59125/process` some confusion in the documentation about this.
 
@@ -25,7 +25,7 @@ Now works on the laptop, speech api is at `http://<webaddress>:59125/process` so
 
 Docker install is broken on Raspberry Pi but should be OK elsewhere:
 
-`docker run -d -p 1880:1880 -v node_red_data:/data   --restart unless-stopped  --name mema_nodered nodered/node-red`
+`docker run -d --network host -v node_red_data:/data   --restart unless-stopped  --name mema_nodered nodered/node-red`
 
 I'm currently running it outside docker as a normal process on the Laptop, gives more access to debugging. 
 

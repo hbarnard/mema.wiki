@@ -23,11 +23,13 @@ Voice commands are configured at the Rhasspy end point. However the database etc
 
 <h3>Intent Server Systemd Service</h3>
 This is in the project file in mema/etc/systemd:
+<pre>
 `cd etc/systemd`
 `sudo cp intent_server.service /etc/systemd/system`
 `sudo systemctl enable intent_server.service`
 `sudo systemctl daemon-reload`
 `sudo systemctl start intent_server`
+</pre>
 This is preliminary and may need a bit of debugging.
 
 

@@ -6,7 +6,7 @@ This probably won't completely 'work', but I'll keep it updated. It will need an
 
 First `git clone https://github.com/hbarnard/mema.git`
 
-Next Docker Installs for Rhasspy, Mimic3 and Node-Red. We are using the host network rather than container network. This means that all the component connections can be configured as `localhost` and, in principle, everything except external AI will work without any network present. Also, the names are now `mema_<something>` for` docker ps -a` convenience etc. etc.
+Next Docker Installs for Rhasspy, Mimic3 and Node-Red. We are using the **host network** rather than container network. This means that all the component connections can be configured as `localhost` and, in principle, everything except external AI will work without any network present. Also, the names are now `mema_<something>` for` docker ps -a` convenience etc. etc.
 
 <h3>Rhasspy</h3>
 

@@ -12,6 +12,12 @@ Mimic3 will be integrated into Rhasspy <i>soon</i>. This is useful because it wi
 
 `mema-flow`, there's just one in the folder, that needs to be imported into node-red when it's running on http://<whatever>:1880. I had some undiagnosed trouble with the Hermes connection at the start. But it seems reliable now?
 
+
+<h3>Package List</h3>
+To play video on main web page:
+sudo apt-get install chromium-codecs-ffmpeg
+
+
 <h3>Python Intent Server</h3>
 
 The configuration is `<project_folder>/etc/mema.ini`. Also, unless you want to test (the normal state of things currently)<br/>

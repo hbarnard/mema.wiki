@@ -20,6 +20,7 @@ This is the 'better' text to speech rather than, for example, espeak. It must be
 
 Now works on the laptop, speech api is at `http://localhost:59125/process` some confusion in the documentation about this.
 
+Probably need `sudo chmod a+rwx "${HOME}/.local/share/mycroft/mimic3"` too. To be investigated.
 
 <h3>Node-Red</h3>
 

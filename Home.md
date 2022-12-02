@@ -34,11 +34,9 @@ General Docker note: **You only want -it if debugging otherwise -d.**
 `
 <h3>Mosquitto</h3>
 
-`apt install mosquitto mosquitto-client`
+`apt install mosquitto mosquitto-dev`
 
 Started to use an external instance of this, rather than the one in Rhasspy. Gives more flexbility and also offloads some tasks from the centre. Also can examine and tune messages. Bit more complexity though.
-
-
 
 <h3>Python3 and Libraries</h3>
 

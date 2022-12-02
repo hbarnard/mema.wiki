@@ -42,24 +42,5 @@ Started to use an external instance of this, rather than the one in Rhasspy. Giv
 
 <h3>Python3 and Libraries</h3>
 
-I'll put these into a requirements file at some stage, but they haven't stabilised yet. Please use the classic method of letting Python complain about things that are missing. Some may also be surplus to requirements now, but there are no big libraries currently. `ntlk` may get used soon though.
-
-`import sys`<br/>
-`import subprocess`<br/>
-`import requests`<br/>
-`import sqlite3`<br/>
-`from pathlib import Path`<br/>
-`from time import sleep`<br/>
-`import board`<br/>
-`import datetime`<br/>
-`#import threading`<br/>
-`import replicate`<br/>
-`from picamera import PiCamera`<br/>
-`# FastApi`<br/>
-`from fastapi import FastAPI, Request`<br/>
-`from fastapi import UploadFile, File, Form`<br/>
-`from fastapi import APIRouter, Query, HTTPException`<br/>
-`from fastapi.templating import Jinja2Templates`<br/>
-`from fastapi.responses import HTMLResponse`<br/>
-`from fastapi.staticfiles import StaticFiles`<br/>
-`from fastapi.middleware.cors import CORSMiddleware`<br/>
+The modules are now in `requirements.txt` in the main directory:
+`pip install -r  requirements.txt`

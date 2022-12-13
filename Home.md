@@ -26,7 +26,7 @@ Probably need `sudo chmod a+rwx "${HOME}/.local/share/mycroft/mimic3"` too. To b
 
 <h3>Node-Red</h3>
 
-Docker install is broken on Raspberry Pi but should be OK elsewhere:
+Docker install is broken on Raspberry Pi Zero (apparently) but should be OK elsewhere:
 
 `docker run -d --network host -v node_red_data:/data   --restart unless-stopped  --name mema_nodered nodered/node-red`
 

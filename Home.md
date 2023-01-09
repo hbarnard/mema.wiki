@@ -44,3 +44,9 @@ Started to use an external instance of this, rather than the one in Rhasspy. Giv
 
 The modules are now in `requirements.txt` in the main directory:
 `pip install -r  requirements.txt`
+
+<h3>Packages</h3>
+Some confusion here because Ubuntu is beginning to use snap rather than apt. However most of them are listed in `install.sh`.
+Also, the current web page launcher is https://github.com/isamert/jaro because xdg-open tends to be flaky on Pi at least. This requires guile (any version) and ./config/associations
+
+

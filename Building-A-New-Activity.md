@@ -1,4 +1,4 @@
-As Mema is based on Rhasspy which is a smart speaker and home automation platform, it is open to new activities. This is analogous to adding a new skill to a home automation server or smart speaker. Normally some Python3 will be required for this.
+As Mema3 is partly based on repurposed [Rhasspy](https://rhasspy.readthedocs.io/en/latest/) which is a smart speaker and home automation platform, it is very open to new activities. This is analogous to adding a new skill to a home automation server or smart speaker. Normally some Python3 will be required for this.
 
 The steps are:
 
@@ -20,7 +20,8 @@ The steps are:
         `'<new_intent>'  : <run_new_command>intent_server.py`
 
 4. Make a function in the intent server for the new command.
-5. If necessary write a script that is called by the function `take_picture.py` is an example, take a look
+5. If necessary write a script that is called by the function `take_picture.py` is an example, take a look. `record_story.py` is more complex because it swaps out rhasspy in order to use the microphone.
+
 6. Normally the scripts return `<something>|media_path` which is then used for the sqllite3 database
 7. Add any necessary entries in `etc/mema.ini` to be used by the script. Note that there are two versions of `mema.ini`, one for laptop and one for Pi in the `etc` folder.
 8. Test the script, you have written in 5. by itself on the command line before integration

@@ -17,6 +17,7 @@ The steps are:
         `'LabelVideo' : run_label_video_command,       `
         `'SlicePie'   : run_pie,`
         `'DuckDuck'   : run_search_command  `
+and generally:
         `'<new_intent>'  : <run_new_command>intent_server.py`
 
 4. Make a function in the intent server for the new command.

@@ -22,7 +22,7 @@ The steps are:
 4. Make a function in the intent server for the new command.
 5. If necessary write a script that is called by the function `take_picture.py` is an example, take a look
 6. Normally the scripts return `<something>|media_path` which is then used for the sqllite3 database
-7. Add any necessary entries in `etc/mema.ini` to be used by the script
+7. Add any necessary entries in `etc/mema.ini` to be used by the script. Note that there are two versions of `mema.ini`, one for laptop and one for Pi in the `etc` folder.
 8. Test the script, you have written in 5. by itself on the command line before integration
 
 This, of course, is not the only way to evolve the project, for example there are cron scripts in `mema/etc/cron/` for making a wordcloud and doing background voice to text transcription. None of these are tested or switched on at time of writing as they are probably not crucial to initial demonstrations.

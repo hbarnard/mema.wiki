@@ -25,5 +25,5 @@ The steps are:
 7. Add any necessary entries in `etc/mema.ini` to be used by the script
 8. Test the script, you have written in 5. by itself on the command line before integration
 
-This, of course, is not the only way to evolve the project, for example there are crons script in `mema/etc/cron/` for making a wordcloud and doing background voice to text transcription. None of these are tested or switched on at time of writing as they are probably not crucial to initial demonstrations.
+This, of course, is not the only way to evolve the project, for example there are cron scripts in `mema/etc/cron/` for making a wordcloud and doing background voice to text transcription. None of these are tested or switched on at time of writing as they are probably not crucial to initial demonstrations.
 

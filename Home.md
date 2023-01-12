@@ -2,7 +2,7 @@
 
 <h2>Build Your Own Mema3</h2>
 
-This probably won't completely 'work', but I'll keep it updated. It will need an Ubuntu system with camera, microphone and speakers. Probably a USB webcam + microphone will work for some of it.
+This probably won't completely 'work', straight out of the box, but I'll keep it updated. It will need an Ubuntu system with camera, microphone and speakers. Probably a USB webcam + microphone will work for some of it.
 
 First `git clone https://github.com/hbarnard/mema.git`
 
@@ -50,6 +50,6 @@ Some confusion here because Ubuntu is beginning to use snap rather than apt. How
 Also, the current web page launcher is https://github.com/isamert/jaro because xdg-open tends to be flaky on Pi at least. This requires guile (any version) and ./config/associations
 
 <h3>Miscellaneous</h3>
-Use `sudo visudo` and add, since **docker images run as root** but we want `intent_server.service` the rest of the application to run as the user (usually pi), so, for example `jaro` opens the display as the 'user'. Let's see whether that's a problem for the Pi, too
+Use <pre>sudo visudo</pre> and add  <pre><username> ALL=(ALL) NOPASSWD: ALL</pre> , since <b>docker images run as root</b> but we want <pre>intent_server.service</pre> the rest of the application to run as the user (usually pi), so, for example `jaro` opens the display as the 'user'. Let's see whether that's a problem for the Pi, too
 
-<username> ALL=(ALL) NOPASSWD: ALL
+

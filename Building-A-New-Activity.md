@@ -18,7 +18,7 @@ The steps are:
         `'SlicePie'   : run_pie,`
         `'DuckDuck'   : run_search_command  `
 and generally:
-        `'<new_intent>'  : <run_new_command>intent_server.py`
+        `'<new_intent>'  : <run_new_command> in intent_server.py`
 
 4. Make a function in the intent server for the new command.
 5. If necessary write a script that is called by the function `take_picture.py` is an example, take a look. `record_story.py` is more complex because it swaps out rhasspy in order to use the microphone.

@@ -52,4 +52,4 @@ Also, the current web page launcher is https://github.com/isamert/jaro because x
 <h3>Miscellaneous</h3>
 Use <pre>sudo visudo</pre> and add  <pre><username> ALL=(ALL) NOPASSWD: ALL</pre> , since <b>docker images run as root</b> but we want <pre>intent_server.service</pre> the rest of the application to run as the user (usually pi), so, for example `jaro` opens the display as the 'user'. Let's see whether that's a problem for the Pi, too
 
-
+The screen blanking on the Pi can be turned off via `raspi-config` rather than xset (or maybe it callxs `xset`?)

@@ -8,7 +8,7 @@ First `git clone https://github.com/hbarnard/mema.git`
 
 Next Docker Installs for Rhasspy, Mimic3 and Node-Red. We are using the **host network** rather than container network. This means that all the component connections can be configured as `localhost` and, in principle, everything except external AI will work without any network present. Also, the names are now `mema_<something>` for` docker ps -a` convenience etc. etc.
 
-There is, in fact, an install script at ./install.sh but it will not configure Rhasspy at the moment, this depends on the configuration of the computer (microphone, speakers etc.). 
+There is, in fact, an install script at `~/mema/install/install.sh` but it will not totally configure Rhasspy at the moment, this depends on the configuration of the computer (microphone, speakers etc.). Also there are some hardcoded paths `/home/pi` in systemd definitions and `mema.ini` for example.
 
 <h3>Rhasspy</h3>
 

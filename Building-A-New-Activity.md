@@ -27,5 +27,8 @@ and generally:
 7. Add any necessary entries in `etc/mema.ini` to be used by the script. Note that there are two versions of `mema.ini`, one for laptop and one for Pi in the `etc` folder.
 8. Test the script, you have written in 5. by itself on the command line before integration
 
+Also, if there is a web element, templates are in `~/mema/templates/en` (to preserve multilingual aspects later on) and static pages are in `~/mema/static` (some subdirectories for the media files here too).
+
+
 This, of course, is not the only way to evolve the project, for example there are cron scripts in `mema/etc/cron/` for making a wordcloud and doing background voice to text transcription. None of these are tested or switched on at time of writing as they are probably not crucial to initial demonstrations.
 

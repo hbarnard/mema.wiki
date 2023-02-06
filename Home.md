@@ -43,13 +43,13 @@ Started to use an external instance of this, rather than the one in Rhasspy. Giv
 <h3>Python3 and Libraries</h3>
 
 The modules are now in `requirements.txt` in the main directory:
-`pip install -r  requirements.txt`
+`pip install -r  requirements/requirements.txt`
 
 <h3>Packages</h3>
-Some confusion here because Ubuntu is beginning to use snap rather than apt. However most of them are listed in `install.sh`.
-Also, the current web page launcher is https://github.com/isamert/jaro because xdg-open tends to be flaky on Pi at least. This requires guile (any version) and ./config/associations
+Some confusion here because Ubuntu is beginning to use `snap` rather than `apt`. However most of them are listed in `install.sh`.
+Also, the current web page launcher is https://github.com/isamert/jaro because xdg-open tends to be flaky on Pi at least. This requires guile (2.0 or 3.0 via apt install) and ./config/associations
 
 <h3>Miscellaneous</h3>
 Use <pre>sudo visudo</pre> and add  <pre><username> ALL=(ALL) NOPASSWD: ALL</pre> , since <b>docker images run as root</b> but we want <pre>intent_server.service</pre> the rest of the application to run as the user (usually pi), so, for example `jaro` opens the display as the 'user'. Let's see whether that's a problem for the Pi, too
 <br/>
-The screen blanking on the Pi can be turned off via `raspi-config` rather than xset (or maybe it callxs `xset`?)
+The screen blanking on the Pi can be turned off via `raspi-config` rather than xset (or maybe it calls `xset`?)

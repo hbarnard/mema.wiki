@@ -13,6 +13,8 @@ In the `cron` (processes run once every clock x) subfolder there are:
 
 5. `transcribe_audio.py` designed to produced audio transcription as a cron for single board computers that are not powerful enough for realtime transcription. This is early stage.
 
+6. `fortune-cookies.txt` a list of sayings (that probably needs a bit of audit for 2023) on the basis that an activity for unprompted comments could be easily designed. This might be a good starter project.
+
 Also all the code is full of `FIXME` comments (therefore use `grep` or similar for the full list), many of these are not serious but they're a good way to get into the code too. It's up to the project itself to make some decisions about _what comes next_.
 
 

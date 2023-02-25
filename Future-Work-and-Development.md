@@ -6,5 +6,14 @@ There's now a folder called `future_development` that contains:
 
 3. `recording-using-physical-buttons.py` an example program to show how to control something from Python on a Pi (or similar compatible SBC) using physical buttons.
 
+
+In the `cron` (processes run once every clock x) subfolder there are:
+
+4. `make_cloud_and_vocabulary.py` designed to produce a static wordcloud from words in the memories and also to update the rhasspy keywords file so a search with existing keywords activity could be programmed. This is complete and untested.
+
+5. `transcribe_audio.py` designed to produced audio transcription as a cron for single board computers that are not powerful enough for realtime transcription. This is early stage.
+
 Also all the code is full of `FIXME` comments (therefore use `grep` or similar for the full list), many of these are not serious but they're a good way to get into the code too. It's up to the project itself to make some decisions about _what comes next_.
+
+
 

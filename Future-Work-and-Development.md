@@ -1,0 +1,10 @@
+There's now a folder called `future_development` that contains:
+
+1. `asr_listen_for_keywords.py` which listens directory for audio frames from `mqtt`. It needs work to check that the words are not current keywords and needs to run as a service.
+
+2. `intent_server_graph-extension.py` same as intent_server.py but some experimental work to handle memgraph, a lightweight graph database. This is probably a good direction of travel from sqlite3
+
+3. `recording-using-physical-buttons.py` an example program to show how to control something from Python on a Pi (or similar compatible SBC) using physical buttons.
+
+Also all the code is full of FIXME comments, many of these are not serious but they're a good way to get into the code too. It's up to the project itself to make some decisions about _what comes next_.
+

@@ -6,5 +6,5 @@ There's now a folder called `future_development` that contains:
 
 3. `recording-using-physical-buttons.py` an example program to show how to control something from Python on a Pi (or similar compatible SBC) using physical buttons.
 
-Also all the code is full of FIXME comments, many of these are not serious but they're a good way to get into the code too. It's up to the project itself to make some decisions about _what comes next_.
+Also all the code is full of `FIXME` comments (therefore use `grep` or similar for the full list), many of these are not serious but they're a good way to get into the code too. It's up to the project itself to make some decisions about _what comes next_.
 

@@ -1,3 +1,5 @@
+## Simple Activity
+
 As Mema3 is partly based on repurposed [Rhasspy](https://rhasspy.readthedocs.io/en/latest/) which is a smart speaker and home automation platform, it is very open to new activities. This is analogous to adding a new skill to a home automation server or smart speaker. Normally some Python3 will be required for this.
 
 The steps are:
@@ -31,4 +33,8 @@ Also, if there is a web element, templates are in `~/mema/templates/en` (to pres
 
 
 This, of course, is not the only way to evolve the project, for example there are cron scripts in `mema/etc/cron/` for making a wordcloud and doing background voice to text transcription. None of these are tested or switched on at time of writing as they are probably not crucial to initial demonstrations.
+
+## MQTT and Specialised Server Based Activity
+
+Since `Rhasspy` is publishing and listening to events on an external (to the Docker image) message broker, it is possible to additions directly from MQTT message subscription and run them as a `systemd` (for example) service, since they'll always need to listen or publish. `face_unlock.py` and `unlock_server.service` are examples of this. There are also possible modifications needed in the `node-red` flow to make sure that anything coded like this doesn't go into the main intent_server.py. Best way to start an activity like this is to examine the face unlock code and configuration.
 

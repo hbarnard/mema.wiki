@@ -5,7 +5,7 @@ As Mema3 is partly based on repurposed [Rhasspy](https://rhasspy.readthedocs.io/
 The steps are:
 
 1. Talk to users and then define the voice commands that start the activity. There can be several, see the current file. 
-2. Put these into `sentences.ini` via `http://<ip_address>:12101/` see left hand menu
+2. Put these into `sentences.ini` via `http://<ip_address>:12101/` see left hand menu, save and **retrain** (usually less than a minute)
 3. Add the new intent keyword into the dispatch table in `intent_server.py`
 `   # intents are the options see: https://stackoverflow.com/questions/17881409/whats-an-alternative-to-if-elif-statements-in-python`
     `{`
